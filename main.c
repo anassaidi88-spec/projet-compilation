@@ -13,7 +13,7 @@ int main(int argc, char **argv) {
     if (argc >= 2) {
         nomFichier = argv[1];
     } else {
-        nomFichier = "tests/test_erreur_sem.pas";
+        nomFichier = "tests/test1.pas";
     }
 
     f = fopen(nomFichier, "r");
@@ -32,7 +32,7 @@ int main(int argc, char **argv) {
     afficherTableSymboles();
 
     if (resultat == 0) {
-        afficherCode(); /* NOUVEAU : Affiche le code intermédiaire */
+        afficherCode(); /* NOUVEAU : Affiche le code intermï¿½diaire */
         printf("\nSucces : Le programme est correct.\n");
     }
 

@@ -1,0 +1,13 @@
+# Exécutables et fichiers objets
+*.exe
+*.o
+*.obj
+*.out
+
+# Dossiers de compilation Code::Blocks
+bin/
+obj/
+
+# Fichiers générés par Code::Blocks
+*.depend
+*.layout
