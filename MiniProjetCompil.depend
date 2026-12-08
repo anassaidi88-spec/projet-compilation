@@ -1,0 +1,92 @@
+# depslib dependency file v1.0
+1796681273 source:c:\users\user\desktop\projet_compil\miniprojetcompil\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lexer.h"
+	"symtab.h"
+	"parser.h"
+	"codegen.h"
+
+1796657851 c:\users\user\desktop\projet_compil\miniprojetcompil\lexer.h
+	<stdio.h>
+	"tokens.h"
+
+1796657803 c:\users\user\desktop\projet_compil\miniprojetcompil\tokens.h
+
+1796680066 c:\users\user\desktop\projet_compil\miniprojetcompil\symtab.h
+
+1796657930 source:c:\users\user\desktop\projet_compil\miniprojetcompil\lexer.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<string.h>
+	"lexer.h"
+	"symtab.h"
+
+1796680406 source:c:\users\user\desktop\projet_compil\miniprojetcompil\symtab.c
+	<stdio.h>
+	<string.h>
+	"symtab.h"
+
+1796679848 c:\users\user\desktop\projet_compil\miniprojetcompil\parser.h
+	"tokens.h"
+	"symtab.h"
+
+1796679860 source:c:\users\user\desktop\projet_compil\miniprojetcompil\parser.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"parser.h"
+	"lexer.h"
+	"symtab.h"
+
+1796681152 c:\users\user\desktop\projet_compil\miniprojetcompil\codegen.h
+
+1796681775 source:c:\users\user\desktop\projet_compil_final\miniprojetcompil\codegen.c
+	<stdio.h>
+	"codegen.h"
+
+1796681152 c:\users\user\desktop\projet_compil_final\miniprojetcompil\codegen.h
+
+1796657930 source:c:\users\user\desktop\projet_compil_final\miniprojetcompil\lexer.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<string.h>
+	"lexer.h"
+	"symtab.h"
+
+1796657851 c:\users\user\desktop\projet_compil_final\miniprojetcompil\lexer.h
+	<stdio.h>
+	"tokens.h"
+
+1796657803 c:\users\user\desktop\projet_compil_final\miniprojetcompil\tokens.h
+
+1796680066 c:\users\user\desktop\projet_compil_final\miniprojetcompil\symtab.h
+
+1796681273 source:c:\users\user\desktop\projet_compil_final\miniprojetcompil\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lexer.h"
+	"symtab.h"
+	"parser.h"
+	"codegen.h"
+
+1796679848 c:\users\user\desktop\projet_compil_final\miniprojetcompil\parser.h
+	"tokens.h"
+	"symtab.h"
+
+1796681845 source:c:\users\user\desktop\projet_compil_final\miniprojetcompil\parser.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"parser.h"
+	"lexer.h"
+	"symtab.h"
+	"codegen.h"
+
+1796680406 source:c:\users\user\desktop\projet_compil_final\miniprojetcompil\symtab.c
+	<stdio.h>
+	<string.h>
+	"symtab.h"
+
